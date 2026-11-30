@@ -11,7 +11,7 @@ type HomeCopy = {
   sousAccroche: string;
   doorsLabel: string;
   contentTag: string;
-  firstCallTag: string;
+  companyTag: string;
   price: string;
   doors: { content: Door; company: Door; session: Door };
   portraitAlt: string;
@@ -69,7 +69,7 @@ export const home: Record<Lang, HomeCopy> = {
     sousAccroche: "Je relie la tech aux vrais enjeux des entreprises.",
     doorsLabel: "Par où continuer",
     contentTag: "Contenus",
-    firstCallTag: "Premier échange offert",
+    companyTag: "Pour votre entreprise",
     price: "199 €",
     doors: {
       content: { title: "L’IA, vue du terrain", desc: "Comment l’IA change nos métiers, et comment l’utiliser concrètement." },
@@ -179,7 +179,7 @@ export const home: Record<Lang, HomeCopy> = {
     sousAccroche: "I connect tech to the real challenges businesses face.",
     doorsLabel: "Where to go next",
     contentTag: "Content",
-    firstCallTag: "Free first call",
+    companyTag: "For your company",
     price: "€199",
     doors: {
       content: { title: "AI, from the field", desc: "How AI is changing our jobs, and how to put it to use in practice." },
