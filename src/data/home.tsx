@@ -78,36 +78,25 @@ export const home: Record<Lang, HomeCopy> = {
     },
     portraitAlt: "Portrait de Corentin Bardouil",
     aboutTitle: "Qui je suis",
-    aboutLead: "Ingénieur, consultant, puis fondateur. Trois métiers, un même fil : rendre la tech vraiment utile.",
+    aboutLead: "Aujourd’hui, j’intègre l’IA directement dans les process métiers des équipes. Mon ambition est de relier la tech aux vrais enjeux des entreprises, pour déployer ce qui leur apporte une valeur réelle.",
     story: [
       <>
-        Tout part d’une curiosité qui ne s’est jamais calmée. Formé à IMT Atlantique puis à Madrid, en ingénierie
-        biomédicale, j’ai fait <strong>mes premiers pas dans l’IA</strong> au CEA, sur l’analyse d’images. De ces années
-        reste un réflexe : comprendre comment les choses fonctionnent avant de promettre ce qu’elles peuvent faire.
+        Depuis l’enfance, <strong>j’ai besoin de comprendre comment fonctionne le monde qui m’entoure</strong>. Cette curiosité m’a conduit à IMT Atlantique, où j’ai travaillé à la conception d’un nanosatellite avec le CNES, avant de me spécialiser en ingénierie biomédicale à Madrid. C’est au CEA que j’ai découvert l’intelligence artificielle, en l’appliquant à l’analyse d’images du ciel nocturne de La Réunion. ChatGPT n’existait pas encore, et j’étais loin d’imaginer que cette technologie transformerait un jour mon métier.
       </>,
       <>
-        Puis près de trois ans de conseil en stratégie, dans la banque et l’assurance. À piloter des projets et des
-        portefeuilles de projets, à faire travailler ensemble directions, métiers et équipes tech, à rendre un sujet
-        complexe assez clair pour qu’un comité tranche. Une école exigeante, où j’ai compris{" "}
-        <strong>comment une entreprise décide vraiment</strong>.
+        J’ai ensuite rejoint un cabinet de conseil en stratégie et en organisation, où j’ai accompagné pendant près de trois ans des banques et des assureurs. J’y ai appris à éclairer les décisions d’un comité de direction et à fédérer directions, équipes métiers et techniques autour d’un même projet. J’y ai aussi vu des mois de réunions s’écouler sans résultat tangible. Cette expérience m’a convaincu <strong>qu’on consacre trop de temps à parler de la technologie, et pas assez à s’en servir</strong>.
       </>,
       <>
-        Restait l’envie de construire. Avec deux associés, j’ai lancé <a href="https://orya.care">Orya</a>, un bracelet
-        connecté pour la sécurité des enfants. Je n’avais jamais créé d’application ;{" "}
-        <strong>cinq mois plus tard, toute la tech tournait</strong>. Puis <a href="https://intake.fr">Intake</a>, une
-        app de planification de course pour le trail, testée par des athlètes élite.
+        J’ai alors choisi de construire. Avec deux amis, nous avons fondé <a href="https://orya.care">Orya</a>, un bracelet connecté dédié à la sécurité des enfants. Je n’avais jamais développé d’application, et <strong>cinq mois plus tard, toute la technologie était en production</strong>. Ce projet m’a tout appris. J’ai depuis lancé <a href="https://intake.fr">Intake</a>, une application de préparation de course pour le trail, et plusieurs entreprises m’ont confié leurs projets tech.
       </>,
       <>
-        En parallèle, <strong>des entreprises m’ont confié leur tech</strong> : une startup de l’épargne, accompagnée de
-        l’audit de son code jusqu’à son MVP, ou une société de gestion dont il a fallu reprendre toute l’infrastructure
-        en quelques jours. Au plus près de leurs vrais problèmes, une conviction s’est imposée.
+        En menant ces projets, j’ai vu l’IA transformer profondément ma façon de travailler. Pourtant, dans beaucoup d’entreprises, elle reste cantonnée à une fenêtre de discussion, et <strong>le quotidien des équipes n’a presque pas changé</strong>.
       </>,
     ],
-    quote: "Avec l’IA, presque tout est devenu faisable. Le vrai travail, c’est de choisir ce qui vaut la peine d’être fait.",
+    quote: "Avec l’IA, presque tout est devenu faisable. Reste à savoir où elle fera vraiment gagner du temps et de l’argent à votre entreprise.",
     today: (
       <>
-        Aujourd’hui, ces trois métiers se rejoignent : avec mon associé,{" "}
-        <strong>nous aidons les entreprises à intégrer l’IA dans leurs process</strong>.{" "}
+        À mes yeux, la suite se joue maintenant. <strong>L’IA quitte cette fenêtre de discussion pour s’intégrer aux process</strong>, et travaille aux côtés des équipes comme un nouveau collaborateur, que l’on forme et que l’on encadre. C’est pourquoi j’en ai fait mon métier. Je pars du quotidien des équipes, j’avance par étapes, et je construis des solutions qui durent.{" "}
         {SHOW_CONTENT ? (
           <>Et ici, je partage ce que j’apprends en chemin, y compris ce qui ne fonctionne pas.</>
         ) : (
@@ -188,37 +177,25 @@ export const home: Record<Lang, HomeCopy> = {
     },
     portraitAlt: "Portrait of Corentin Bardouil",
     aboutTitle: "About me",
-    aboutLead: "Engineer, consultant, then founder. Three jobs, one thread: making tech genuinely useful.",
+    aboutLead: "Today, I integrate AI directly into teams’ business processes. My ambition is to connect tech to the real challenges businesses face, and to deploy what brings them real value.",
     story: [
       <>
-        It all starts with a curiosity that never settled down. Trained at IMT Atlantique, then in Madrid in biomedical
-        engineering, I took <strong>my first steps in AI</strong> at the CEA, the French public research organization,
-        working on image analysis. Those years left me with a reflex: understand how things work before promising what
-        they can do.
+        Since childhood, <strong>I’ve needed to understand how the world around me works</strong>. That curiosity led me to IMT Atlantique, where I worked on the design of a nanosatellite with CNES, the French space agency, before specializing in biomedical engineering in Madrid. It was at CEA that I discovered artificial intelligence, applying it to the analysis of night-sky images over Réunion Island. ChatGPT didn’t exist yet, and I was far from imagining that this technology would one day transform my work.
       </>,
       <>
-        Then nearly three years in strategy consulting, in banking and insurance. Running projects and project
-        portfolios, getting executives, business teams and tech teams to work together, making a complex issue clear
-        enough for a committee to decide. A demanding school, where I learned{" "}
-        <strong>how a company really makes decisions</strong>.
+        I then joined a strategy and organization consulting firm, where I spent nearly three years working with banks and insurers. I learned to inform the decisions of an executive committee and to bring leadership, business and technical teams together around a shared project. I also saw months of meetings go by without tangible results. That experience convinced me that <strong>we spend too much time talking about technology, and not enough time using it</strong>.
       </>,
       <>
-        What remained was the urge to build. With two partners, I launched <a href="https://orya.care">Orya</a>, a
-        connected bracelet for children’s safety. I had never built an app;{" "}
-        <strong>five months later, all the tech was running</strong>. Then <a href="https://intake.fr">Intake</a>, a
-        race-planning app for trail running, tested by elite athletes.
+        So I chose to build. With two friends, we founded <a href="https://orya.care">Orya</a>, a connected bracelet designed for children’s safety. I had never developed an app, and <strong>five months later, all the technology was in production</strong>. That project taught me everything. Since then, I’ve launched <a href="https://intake.fr">Intake</a>, a race preparation app for trail running, and several companies have entrusted me with their tech projects.
       </>,
       <>
-        Alongside that, <strong>companies trusted me with their tech</strong>: a savings startup, from the audit of its
-        code to its MVP, or an asset management firm whose entire infrastructure had to be taken over in a few days.
-        Working that close to their real problems, one conviction took hold.
+        Leading these projects, I saw AI profoundly transform the way I work. Yet in many companies, it remains confined to a chat window, and <strong>teams’ day-to-day work has barely changed</strong>.
       </>,
     ],
-    quote: "With AI, almost anything has become possible. The real work is choosing what is worth doing.",
+    quote: "With AI, almost anything has become possible. Now the question is where it will truly save your company time and money.",
     today: (
       <>
-        Today, these three jobs come together: with my partner,{" "}
-        <strong>we help companies bring AI into their processes</strong>.{" "}
+        To me, what comes next is happening now. <strong>AI is leaving that chat window to become part of processes</strong>, working alongside teams like a new team member you train and supervise. That’s why I’ve made it my profession. I start from how teams actually work, move forward step by step, and build solutions that last.{" "}
         {SHOW_CONTENT ? (
           <>And here, I share what I learn along the way, including what doesn’t work.</>
         ) : (
