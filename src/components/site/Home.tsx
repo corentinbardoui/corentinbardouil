@@ -73,7 +73,7 @@ export function Home({ lang }: { lang: Lang }) {
                 </a>
               )}
               <CompanyButton className="porte">
-                <DoorBody num="02" tag={t.firstCallTag} arrow="droite" {...t.doors.company} />
+                <DoorBody num="02" tag={t.companyTag} arrow="droite" {...t.doors.company} />
               </CompanyButton>
               <a className="porte" href="#echange">
                 <DoorBody num="03" tag={t.price} arrow="droite" {...t.doors.session} />

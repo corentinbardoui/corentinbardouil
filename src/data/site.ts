@@ -10,7 +10,7 @@ export const LEGAL_DATE = "2026-11-27";
 
 // Date de dernière modification du contenu, reprise dans le sitemap.
 // À mettre à jour quand les textes des pages changent.
-export const LAST_UPDATE = "2026-11-27";
+export const LAST_UPDATE = "2026-11-30";
 
 // Lancement : passer à true pour afficher la section « Ce que je partage », son lien de menu,
 // la carte 01 vers cette section et la dernière phrase du récit correspondante.
