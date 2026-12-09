@@ -72,7 +72,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid cur
 /* Haut de page : encart bleu nuit et verre cannelé, comme la bannière LinkedIn.
    Le statut est dans l'étiquette jaune, la promesse en titre sur une ligne. */
 .hero-zone{padding:0 24px}
-.hero-panneau{position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:clamp(480px,calc(100svh - 156px),960px);max-width:1336px;margin:0 auto;box-sizing:border-box;padding:72px 48px 40px;background:radial-gradient(120% 120% at 100% 100%,rgba(134,207,232,.14) 0%,rgba(134,207,232,0) 60%),linear-gradient(165deg,#10204A 0%,#0A1633 55%,#070F27 100%);color:#FFFFFF;border-radius:2px}
+.hero-panneau{position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:clamp(480px,calc(100svh - 220px),960px);max-width:1336px;margin:0 auto;box-sizing:border-box;padding:72px 48px 40px;background:radial-gradient(120% 120% at 100% 100%,rgba(134,207,232,.14) 0%,rgba(134,207,232,0) 60%),linear-gradient(165deg,#10204A 0%,#0A1633 55%,#070F27 100%);color:#FFFFFF;border-radius:2px}
 .hero-verre{position:absolute;inset:0;background:url(/images/verre-encart.png) right center/cover no-repeat;pointer-events:none}
 .hero-contenu{position:relative;flex:1;width:100%;max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:56px}
 .hero-grille{flex:1;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:48px;align-items:center;align-content:center}
@@ -90,8 +90,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid cur
 .porte-corps{display:flex;flex-direction:column;gap:6px}
 .porte-titre{font-size:24px;line-height:30px;font-weight:500;letter-spacing:-0.035em}
 .porte-desc{min-height:44px;font-size:15px;line-height:22px;color:#AEB6C6}
-.espace-hero{position:relative;height:64px}
-.indice{position:absolute;z-index:1;left:calc(50% - 22px);top:10px;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;color:#0A1633;transition:opacity .2s ease,visibility .2s}
+.espace-hero{position:relative;height:128px}
+.indice{position:absolute;z-index:1;left:calc(50% - 22px);top:42px;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;color:#0A1633;transition:opacity .2s ease,visibility .2s}
 .indice:hover{color:#0A1633}
 .indice svg{animation:indice 1.8s ease-in-out infinite}
 .indice.efface{opacity:0;visibility:hidden}
@@ -270,6 +270,12 @@ a.carte:hover .titre-carte{text-decoration:underline;text-underline-offset:4px}
 .porte{min-height:0}
 .sujets{grid-template-columns:minmax(0,1fr);gap:32px}
 .etapes{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+/* Écrans peu hauts (portables) : le haut de page se resserre pour que la flèche reste visible. */
+@media (min-width:761px) and (max-height:760px){
+.hero-panneau{padding-top:48px}
+.hero-contenu{gap:40px}
 }
 
 /* Petit écran d'ordinateur : les trois cartes restent alignées. */
