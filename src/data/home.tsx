@@ -130,7 +130,7 @@ export const home: Record<Lang, HomeCopy> = {
     },
     band: {
       kicker: "Pour votre entreprise",
-      title: "Intégrer l’IA dans vos process métiers internes.",
+      title: "Intégrer l’IA dans vos process métiers.",
       problem: "Beaucoup d’entreprises utilisent déjà ChatGPT, Claude ou Copilot. Pourtant, au quotidien, presque rien n’a changé : on copie, on colle, on relance à la main.",
       method: "Les outils sont là, il manque la méthode.",
       answer: "Nous partons de vos process pour repérer où l’IA fait vraiment gagner du temps, puis la mettre en place avec vos équipes.",
@@ -229,7 +229,7 @@ export const home: Record<Lang, HomeCopy> = {
     },
     band: {
       kicker: "For your company",
-      title: "Bring AI into your internal business processes.",
+      title: "Bring AI into your business processes.",
       problem: "Many companies already use ChatGPT, Claude or Copilot. Yet day to day, almost nothing has changed: people copy, paste and chase things up by hand.",
       method: "The tools are there. What’s missing is the method.",
       answer: "We start from your processes to find where AI really saves time, then put it in place with your teams.",
