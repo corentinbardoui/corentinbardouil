@@ -28,7 +28,7 @@ Bilingual showcase site (FR at the root, EN under `/en`), reproduced from the de
 - `CompanyDialog` (client): native `<dialog>`, posts to Formspree. Every company button is a `CompanyButton`.
 - `BookingButton` (client): Cal.com modal, loaded only on click, plain link as fallback.
 - `MobileMenu` (client): the `<details>` menu below 760px.
-- `Scroll` (client): `Header` (the single header, which turns into a floating bar as soon as the page scrolls; keep its height plus bottom margin constant) and `ScrollHint` (white arrow at the bottom of the hero panel, hidden under 760px).
+- `Scroll` (client): `Header` (the single header, which turns into a floating bar as soon as the page scrolls; keep its height plus bottom margin constant) and `ScrollHint` (arrow in the white band under the hero, hidden under 760px).
 - Smooth scrolling is CSS, off with reduced motion. Keep `data-scroll-behavior="smooth"` on `<html>` and give new anchored sections an `id` so they get `scroll-margin-top`.
 
 **Content**:
@@ -43,7 +43,7 @@ Bilingual showcase site (FR at the root, EN under `/en`), reproduced from the de
 
 **Styling**: plain CSS in `src/app/globals.css`, no Tailwind. Breakpoints at 1040px and 760px.
 - Palette: night blue `#0A1633` (hero gradient `#10204A` to `#070F27`, company band, footer), slate cards `#222D47` (hero cards `rgba(36,47,72,.92)` with a 32px backdrop blur), light `#F4F6F8`, frost `#86CFE8` `#CFECF6`, deep frost `#1E7392`, frame corners `#3592B5` (frost on night blue), yellow `#FFD27A` for the status label only. No peach anymore. 2px radius, except the status label (pill).
-- Hero: night blue panel with the reeded glass texture (`public/images/verre-encart.png`, `verre-encart-mobile.png` under 760px), the name in the viewfinder frame, the status in the yellow label, then the promise, sized to stay on one line on a computer in both languages (it wraps, balanced, if it ever runs short of room). On a computer or tablet the panel fills the screen under the header, with the same 24px margin at the bottom as on the sides (`min-height` with a clamp): the name and the promise sit in the middle, the three cards at the bottom. Centered under 760px, where the panel keeps its natural height.
+- Hero: night blue panel with the reeded glass texture (`public/images/verre-encart.png`, `verre-encart-mobile.png` under 760px), the name in the viewfinder frame, the status in the yellow label, then the promise, sized to stay on one line on a computer in both languages (it wraps, balanced, if it ever runs short of room). On a computer or tablet the panel fills the screen under the header and leaves only the 64px band of the scroll arrow below it (`min-height` with a clamp): the name and the promise sit in the middle, the three cards at the bottom. Centered under 760px, where the panel keeps its natural height.
 - Portrait: the photo inside the four viewfinder corners (`.portrait .coin`), no offset block behind it.
 
 **Fonts**: self-hosted with `next/font/local` (`src/app/fonts.ts`): Manrope (`--font-manrope`) for text, Unbounded 600 (`--font-unbounded`) for the name only.
