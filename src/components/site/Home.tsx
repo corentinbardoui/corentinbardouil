@@ -80,12 +80,9 @@ export function Home({ lang }: { lang: Lang }) {
               </a>
             </nav>
           </div>
+          <ScrollHint href="#qui" label={chrome[lang].toAbout} />
         </div>
       </section>
-
-      <div className="espace-hero">
-        <ScrollHint href="#qui" label={chrome[lang].toAbout} />
-      </div>
 
       <section id="qui" className="section">
         <div className="wrap qui">

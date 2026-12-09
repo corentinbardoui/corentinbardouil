@@ -71,11 +71,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid cur
 
 /* Haut de page : encart bleu nuit et verre cannelé, comme la bannière LinkedIn.
    Le statut est dans l'étiquette jaune, la promesse en titre sur une ligne. */
-.hero-zone{padding:0 24px}
-.hero-panneau{position:relative;overflow:hidden;max-width:1336px;margin:0 auto;box-sizing:border-box;padding:104px 48px 40px;background:radial-gradient(120% 120% at 100% 100%,rgba(134,207,232,.14) 0%,rgba(134,207,232,0) 60%),linear-gradient(165deg,#10204A 0%,#0A1633 55%,#070F27 100%);color:#FFFFFF;border-radius:2px}
+.hero-zone{padding:0 24px 48px}
+.hero-panneau{position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:clamp(560px,calc(100svh - 116px),960px);max-width:1336px;margin:0 auto;box-sizing:border-box;padding:72px 48px 88px;background:radial-gradient(120% 120% at 100% 100%,rgba(134,207,232,.14) 0%,rgba(134,207,232,0) 60%),linear-gradient(165deg,#10204A 0%,#0A1633 55%,#070F27 100%);color:#FFFFFF;border-radius:2px}
 .hero-verre{position:absolute;inset:0;background:url(/images/verre-encart.png) right center/cover no-repeat;pointer-events:none}
-.hero-contenu{position:relative;max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:120px}
-.hero-grille{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:48px;align-items:center}
+.hero-contenu{position:relative;flex:1;width:100%;max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:56px}
+.hero-grille{flex:1;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:48px;align-items:center;align-content:center}
 .nom-bloc{position:relative;justify-self:start;padding:20px 24px}
 .hero-panneau .coin{border-color:#86CFE8}
 .nom{font-size:clamp(36px,3.9vw,56px);line-height:0.96;letter-spacing:-0.04em}
@@ -90,9 +90,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid cur
 .porte-corps{display:flex;flex-direction:column;gap:6px}
 .porte-titre{font-size:24px;line-height:30px;font-weight:500;letter-spacing:-0.035em}
 .porte-desc{min-height:44px;font-size:15px;line-height:22px;color:#AEB6C6}
-.espace-hero{position:relative;height:48px}
-.indice{position:absolute;z-index:1;left:calc(50% - 22px);top:55px;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;color:#0A1633;transition:opacity .2s ease,visibility .2s}
-.indice:hover{color:#0A1633}
+.indice{position:absolute;z-index:1;left:calc(50% - 22px);bottom:22px;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;color:#FFFFFF;transition:opacity .2s ease,visibility .2s}
+.indice:hover{color:#FFFFFF}
 .indice svg{animation:indice 1.8s ease-in-out infinite}
 .indice.efface{opacity:0;visibility:hidden}
 @keyframes indice{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
@@ -297,7 +296,7 @@ a.carte:hover .titre-carte{text-decoration:underline;text-underline-offset:4px}
 .entete{width:calc(100% - 40px);margin-top:8px;margin-bottom:8px}
 .entete.flottante{margin-bottom:12px;padding-left:16px}
 .flottante .marque{font-size:14px}
-.espace-hero .indice{display:none}
+.indice{display:none}
 #qui,.contenus,.entreprise,.echange{padding-top:64px;padding-bottom:64px}
 .nav-liens,.entete-entreprise{display:none}
 .menu-mobile{display:block}
@@ -311,7 +310,8 @@ a.carte:hover .titre-carte{text-decoration:underline;text-underline-offset:4px}
 .hero-zone{padding:0 12px}
 .hero-panneau{padding:36px 16px 16px}
 .hero-contenu{gap:36px}
-.espace-hero{height:0}
+.hero-zone{padding-bottom:0}
+.hero-panneau{min-height:0}
 .portes{gap:8px}
 .porte{gap:12px;padding:16px 18px}
 .porte-tete{font-size:14px}
