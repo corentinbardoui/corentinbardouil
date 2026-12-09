@@ -59,39 +59,37 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid cur
 .menu-lien:hover{background:#F4F6F8;color:#0A1633}
 .menu-entreprise{width:100%;box-sizing:border-box;border:0;border-top:1px solid #E8EBF2;background:none;text-align:left}
 
-/* Dégradés et cadre de visée */
+/* Voile givre et cadre de visée */
 .degrade{position:absolute;inset:0}
-[class*="peche-"]{opacity:.45}
-.givre-haut{background:radial-gradient(90% 125% at 100% 100%,#86CFE8 0%,color-mix(in srgb,#86CFE8 55%,transparent) 36%,transparent 72%)}
-.peche-haut{background:radial-gradient(45% 85% at 0% 100%,#F6B89A 0%,color-mix(in srgb,#F6B89A 45%,transparent) 40%,transparent 75%)}
 .givre-panneau{background:radial-gradient(80% 150% at 100% 100%,#86CFE8 0%,color-mix(in srgb,#86CFE8 50%,transparent) 36%,transparent 72%)}
-.peche-panneau{background:radial-gradient(40% 130% at 0% 100%,#F6B89A 0%,color-mix(in srgb,#F6B89A 45%,transparent) 40%,transparent 75%)}
 .givre-fenetre{background:radial-gradient(90% 160% at 100% 100%,#86CFE8 0%,color-mix(in srgb,#86CFE8 50%,transparent) 36%,transparent 72%)}
-.peche-fenetre{background:radial-gradient(50% 140% at 0% 100%,#F6B89A 0%,color-mix(in srgb,#F6B89A 45%,transparent) 40%,transparent 75%)}
 .coin{position:absolute;width:16px;height:16px;border:0 solid #3592B5}
 .coin-hg{top:0;left:0;border-top-width:2px;border-left-width:2px}
 .coin-hd{top:0;right:0;border-top-width:2px;border-right-width:2px}
 .coin-bg{bottom:0;left:0;border-bottom-width:2px;border-left-width:2px}
 .coin-bd{bottom:0;right:0;border-bottom-width:2px;border-right-width:2px}
 
-/* Haut de page */
+/* Haut de page : encart bleu nuit et verre cannelé, comme la bannière LinkedIn.
+   Le statut est dans l'étiquette jaune, la promesse en titre sur une ligne. */
 .hero-zone{padding:0 24px}
-.hero-panneau{position:relative;overflow:hidden;max-width:1336px;margin:0 auto;box-sizing:border-box;padding:104px 48px 40px;background:#F4F6F8;border-radius:2px}
+.hero-panneau{position:relative;overflow:hidden;max-width:1336px;margin:0 auto;box-sizing:border-box;padding:104px 48px 40px;background:radial-gradient(120% 120% at 100% 100%,rgba(134,207,232,.14) 0%,rgba(134,207,232,0) 60%),linear-gradient(165deg,#10204A 0%,#0A1633 55%,#070F27 100%);color:#FFFFFF;border-radius:2px}
+.hero-verre{position:absolute;inset:0;background:url(/images/verre-encart.png) right center/cover no-repeat;pointer-events:none}
 .hero-contenu{position:relative;max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:120px}
 .hero-grille{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:48px;align-items:center}
 .nom-bloc{position:relative;justify-self:start;padding:20px 24px}
+.hero-panneau .coin{border-color:#86CFE8}
 .nom{font-size:clamp(36px,3.9vw,56px);line-height:0.96;letter-spacing:-0.04em}
-.hero-textes{display:flex;flex-direction:column;gap:18px}
-.accroche{font-size:clamp(34px,4.4vw,64px);line-height:1.05;font-weight:500;letter-spacing:-0.05em}
-.sous-accroche{font-size:clamp(22px,2.3vw,34px);line-height:1.25;letter-spacing:-0.025em;color:#1E7392}
+.hero-textes{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.statut{display:inline-flex;align-items:center;height:44px;padding:0 20px;box-sizing:border-box;border-radius:999px;background:#FFD27A;color:#0A1633;font-size:20px;line-height:1;font-weight:600;letter-spacing:-0.02em}
+.accroche{font-size:clamp(26px,2.3vw,33px);line-height:1.15;font-weight:600;letter-spacing:-0.035em;text-wrap:balance}
 .portes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.porte{display:flex;flex-direction:column;justify-content:space-between;gap:40px;width:100%;min-height:184px;box-sizing:border-box;padding:24px;background:rgba(255,255,255,0.72);border:0;border-radius:2px;text-align:left;text-decoration:none;appearance:none}
-.porte:hover{background:#FFFFFF;color:#0A1633}
-.porte-tete{display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:15px;line-height:22px;color:#3C4A6E}
-.porte-tete>span:last-child{display:inline-flex;align-items:center;gap:10px;color:#0A1633;font-weight:500}
+.porte{display:flex;flex-direction:column;justify-content:space-between;gap:40px;width:100%;min-height:184px;box-sizing:border-box;padding:24px;background:rgba(36,47,72,0.92);-webkit-backdrop-filter:blur(32px);backdrop-filter:blur(32px);box-shadow:inset 0 0 0 1px rgba(255,255,255,0.14);border:0;border-radius:2px;color:#FFFFFF;text-align:left;text-decoration:none;appearance:none}
+.porte:hover{background:rgba(48,60,88,0.94);color:#FFFFFF}
+.porte-tete{display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:15px;line-height:22px;color:#AEB6C6}
+.porte-tete>span:last-child{display:inline-flex;align-items:center;gap:10px;color:#FFFFFF;font-weight:500}
 .porte-corps{display:flex;flex-direction:column;gap:6px}
 .porte-titre{font-size:24px;line-height:30px;font-weight:500;letter-spacing:-0.035em}
-.porte-desc{min-height:44px;font-size:15px;line-height:22px;color:#3C4A6E}
+.porte-desc{min-height:44px;font-size:15px;line-height:22px;color:#AEB6C6}
 .espace-hero{position:relative;height:48px}
 .indice{position:absolute;z-index:1;left:calc(50% - 22px);top:55px;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;color:#0A1633;transition:opacity .2s ease,visibility .2s}
 .indice:hover{color:#0A1633}
@@ -102,8 +100,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid cur
 /* Qui je suis */
 #qui{padding:112px 0 120px}
 .qui{display:grid;grid-template-columns:minmax(0,0.75fr) minmax(0,1.25fr);grid-template-areas:'portrait tete' 'portrait lignes';grid-template-rows:auto 1fr;column-gap:96px;row-gap:40px;align-items:start}
-.portrait{grid-area:portrait;position:relative;padding:0 16px 16px 0}
-.portrait-fond{position:absolute;left:16px;top:16px;right:0;bottom:0;background:#0A1633;border-radius:2px}
+.portrait{grid-area:portrait;position:relative;padding:18px}
+.portrait .coin{width:36px;height:36px}
+.portrait .coin-hg{border-top-width:3px;border-left-width:3px}
+.portrait .coin-hd{border-top-width:3px;border-right-width:3px}
+.portrait .coin-bg{border-bottom-width:3px;border-left-width:3px}
+.portrait .coin-bd{border-bottom-width:3px;border-right-width:3px}
 .portrait-image{position:relative;aspect-ratio:4 / 5;background:#E8EBF2;border-radius:2px;overflow:hidden}
 .portrait-image img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 10%}
 .qui-tete{grid-area:tete;display:flex;flex-direction:column;gap:20px}
@@ -129,7 +131,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid cur
 .carte{text-decoration:none}
 a.carte:hover .titre-carte{text-decoration:underline;text-underline-offset:4px}
 .une{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;align-items:center}
-.une-couverture{position:relative;aspect-ratio:16 / 9;background:#04060C;color:#F4F6F8;border-radius:2px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;box-sizing:border-box;padding:32px}
+.une-couverture{position:relative;aspect-ratio:16 / 9;background:#0A1633;color:#F4F6F8;border-radius:2px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;box-sizing:border-box;padding:32px}
 .une-couverture>span:first-child{font-size:15px;line-height:22px;color:#AEB6C6}
 .couverture-une{max-width:70%;font-size:clamp(28px,3.6vw,52px);line-height:1.06;font-weight:500;letter-spacing:-0.05em}
 .une-bas{display:flex;align-items:flex-end;justify-content:space-between}
@@ -144,7 +146,7 @@ a.carte:hover .titre-carte{text-decoration:underline;text-underline-offset:4px}
 .cartes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;padding-top:16px}
 .cartes>.carte{display:flex;flex-direction:column;gap:16px}
 .cartes::-webkit-scrollbar{display:none}
-.couverture{aspect-ratio:4 / 3;background:#0B111D;color:#F4F6F8;border-radius:2px;box-sizing:border-box;padding:24px;display:flex;flex-direction:column;justify-content:space-between}
+.couverture{aspect-ratio:4 / 3;background:#222D47;color:#F4F6F8;border-radius:2px;box-sizing:border-box;padding:24px;display:flex;flex-direction:column;justify-content:space-between}
 .carte:nth-child(2) .couverture{background:color-mix(in srgb,#86CFE8 38%,#FFFFFF);color:#0A1633}
 .carte:nth-child(3) .couverture{background:#F4F6F8;color:#0A1633;box-shadow:inset 0 0 0 1px #C9D0DF}
 .couverture-titre{font-size:34px;line-height:36px;font-weight:500;letter-spacing:-0.05em}
@@ -152,7 +154,7 @@ a.carte:hover .titre-carte{text-decoration:underline;text-underline-offset:4px}
 .cartes .titre-carte{font-size:20px;line-height:26px;font-weight:500;letter-spacing:-0.025em}
 
 /* Bande « Pour votre entreprise » */
-.nuit{background:#04060C;color:#F4F6F8}
+.nuit{background:#0A1633;color:#F4F6F8}
 .nuit a:hover{color:#FFFFFF}
 .entreprise{padding:120px 0}
 .bande{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,0.8fr);grid-template-areas:'texte cas' 'cta cas';column-gap:64px;row-gap:32px;align-items:center}
@@ -167,7 +169,7 @@ a.carte:hover .titre-carte{text-decoration:underline;text-underline-offset:4px}
 .bouton-clair{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 24px;box-sizing:border-box;border:0;border-radius:2px;background:#F4F6F8;color:#0A1633;font-size:18px;line-height:24px;font-weight:500;letter-spacing:-0.02em;white-space:nowrap}
 .bouton-clair:hover{background:#FFFFFF}
 .cas{grid-area:cas;display:flex;flex-direction:column;gap:14px}
-.cas li{align-self:flex-start;width:320px;box-sizing:border-box;padding:16px 20px;background:#0B111D;border:1px solid #2A3040;border-radius:2px;display:flex;flex-direction:column;gap:3px}
+.cas li{align-self:flex-start;width:320px;box-sizing:border-box;padding:16px 20px;background:#222D47;border:1px solid rgba(255,255,255,0.14);border-radius:2px;display:flex;flex-direction:column;gap:3px}
 .cas li:nth-child(2){align-self:center}
 .cas li:nth-child(3){align-self:flex-end}
 .cas li span:nth-child(1){font-size:13px;line-height:18px;font-weight:500;color:#86CFE8}
@@ -299,11 +301,13 @@ a.carte:hover .titre-carte{text-decoration:underline;text-underline-offset:4px}
 #qui,.contenus,.entreprise,.echange{padding-top:64px;padding-bottom:64px}
 .nav-liens,.entete-entreprise{display:none}
 .menu-mobile{display:block}
-.hero-grille{grid-template-columns:minmax(0,1fr);gap:22px}
+.hero-grille{grid-template-columns:minmax(0,1fr);gap:22px;justify-items:center;text-align:center}
+.hero-verre{background-image:url(/images/verre-encart-mobile.png)}
 .nom{font-size:28px}
-.nom-bloc{padding:14px 18px}
-.accroche{font-size:clamp(30px,9vw,38px);line-height:1.08}
-.sous-accroche{font-size:24px;line-height:31px}
+.nom-bloc{justify-self:center;padding:14px 18px}
+.hero-textes{align-items:center}
+.statut{height:36px;padding:0 16px;font-size:16px}
+.accroche{font-size:26px;line-height:1.25}
 .hero-zone{padding:0 12px}
 .hero-panneau{padding:36px 16px 16px}
 .hero-contenu{gap:36px}

@@ -7,8 +7,9 @@ type Item = { label: string; title: string; text: string };
 type Card = { cover: ReactNode; format: string; title: string; url: string };
 
 type HomeCopy = {
-  accroche: string;
-  sousAccroche: string;
+  // Haut de page : le statut dans l'étiquette, puis la promesse en titre (comme la bannière LinkedIn).
+  statut: string;
+  promesse: string;
   doorsLabel: string;
   contentTag: string;
   companyTag: string;
@@ -65,8 +66,8 @@ function Linkedin({ children }: { children: ReactNode }) {
 
 export const home: Record<Lang, HomeCopy> = {
   fr: {
-    accroche: "Ingénieur et fondateur.",
-    sousAccroche: "Je relie la tech aux vrais enjeux des entreprises.",
+    statut: "Ingénieur et fondateur",
+    promesse: "Je relie la tech aux vrais enjeux des entreprises.",
     doorsLabel: "Par où continuer",
     contentTag: "Contenus",
     companyTag: "Pour votre entreprise",
@@ -164,8 +165,8 @@ export const home: Record<Lang, HomeCopy> = {
     },
   },
   en: {
-    accroche: "Engineer and founder.",
-    sousAccroche: "I connect tech to the real challenges businesses face.",
+    statut: "Engineer and founder",
+    promesse: "I connect tech to the real challenges businesses face.",
     doorsLabel: "Where to go next",
     contentTag: "Content",
     companyTag: "For your company",

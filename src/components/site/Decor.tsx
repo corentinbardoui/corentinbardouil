@@ -1,11 +1,6 @@
-/** Dégradé givre et pêche, posé en fond d'un bloc positionné. */
-export function Gradient({ variant }: { variant: "haut" | "panneau" | "fenetre" }) {
-  return (
-    <>
-      <div aria-hidden="true" className={`degrade givre-${variant}`} />
-      <div aria-hidden="true" className={`degrade peche-${variant}`} />
-    </>
-  );
+/** Voile givre, posé en fond d'un bloc positionné (panneau de réservation, en-tête de la fenêtre entreprise). */
+export function Gradient({ variant }: { variant: "panneau" | "fenetre" }) {
+  return <div aria-hidden="true" className={`degrade givre-${variant}`} />;
 }
 
 /** Les quatre coins du cadre de visée. */
