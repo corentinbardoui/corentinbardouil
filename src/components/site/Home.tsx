@@ -47,7 +47,7 @@ export function Home({ lang }: { lang: Lang }) {
     <SiteShell lang={lang} page="home">
       <section className="hero-zone">
         <div className="hero-panneau">
-          <Gradient variant="haut" />
+          <div aria-hidden="true" className="hero-verre" />
           <div className="hero-contenu">
             <div className="hero-grille">
               <div className="nom-bloc">
@@ -58,8 +58,8 @@ export function Home({ lang }: { lang: Lang }) {
                 </h1>
               </div>
               <div className="hero-textes">
-                <p className="accroche">{t.accroche}</p>
-                <p className="sous-accroche">{t.sousAccroche}</p>
+                <p className="statut">{t.statut}</p>
+                <p className="accroche">{t.promesse}</p>
               </div>
             </div>
             <nav className="portes" aria-label={t.doorsLabel}>
@@ -90,7 +90,7 @@ export function Home({ lang }: { lang: Lang }) {
       <section id="qui" className="section">
         <div className="wrap qui">
           <div className="portrait">
-            <div aria-hidden="true" className="portrait-fond" />
+            <Corners />
             <div className="portrait-image">
               <Image
                 src="/images/portrait-corentin.jpg"
